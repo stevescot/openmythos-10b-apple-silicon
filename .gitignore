@@ -1,0 +1,36 @@
+# Checkpoints
+checkpoints_10b/
+*.pt
+*.safetensors
+
+# Logs
+runs/
+*.log
+
+# Cache
+__pycache__/
+*.pyc
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+.tmp
+*.tmp
