@@ -1,6 +1,6 @@
 # OpenMythos 10B — Apple Silicon Training
 
-Training harness for [OpenMythos](https://github.com/open-mythos/openmythos) 10B model on Mac Studios with Apple Silicon (MPS).
+Training harness for [OpenMythos](https://github.com/kyegomez/OpenMythos/tree/main) 10B model on Mac Studios (MPS) and NVIDIA GPUs (CUDA).
 
 **Part of:** [openmythos-swarm](https://github.com/stevescot/openmythos-swarm) federated training network
 
@@ -17,6 +17,9 @@ python 10b_apple_silicon.py
 
 # Or customize
 MYTHOS_SEQ_LEN=2048 MYTHOS_GRAD_ACCUM=8 python 10b_apple_silicon.py
+
+# Mac: Uses MPS automatically
+# NVIDIA: Uses CUDA automatically (via 10b_cross_platform.py)
 ```
 
 ## What's Included
@@ -26,7 +29,8 @@ MYTHOS_SEQ_LEN=2048 MYTHOS_GRAD_ACCUM=8 python 10b_apple_silicon.py
 | `10b_apple_silicon.py` | Main training script (MPS-optimized) |
 | `10b_cross_platform.py` | Multi-device trainer (MPS + CUDA + CPU) |
 | `requirements.txt` | Dependencies |
-| `TRAINING_GUIDE.md` | Detailed config + environment variables |
+
+**To run as a worker in the federated network:** Use `worker/contrib.py` in openmythos-swarm which auto-detects your device and calls the appropriate training script.
 
 ## Architecture: How Training Works
 
